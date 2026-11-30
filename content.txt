@@ -213,7 +213,7 @@ intro: Pick how each event is widely understood under the treaty: permitted, pro
 QUESTION
 question: Subcritical experiments with fissile material
 answer: permitted
-explain: Subcritical experiments, which do not produce a self-sustaining fission chain reaction, are permitted. However, it is worth keeping in mind that some non-nuclear weapon states under the NPT view subcritical experiments as a violation of the spirit, if not letter of the CTBT.
+explain: Subcritical experiments are understood to be fully consistent with the CTBT since no self-sustaining chain reaction occurs despite the presence of fissile material. However, some non-nuclear weapon states under the NPT view subcritical experiments as a violation of the spirit, if not letter of the CTBT.
 
 QUESTION
 question: Hydronuclear tests releasing a few kilograms of TNT equivalent
@@ -226,7 +226,7 @@ show verdict: no
 QUESTION
 question: Fully-contained hydronuclear tests conducted inside a containment vessel in a laboratory
 answer: unclear or prohibited
-explain: Again, it depends on whom you ask. According to the US interpretation of the zero-yield standard, hydronuclear tests are prohibited, regardless of whether they are conducted in a laboratory containment vessel. However, it is unlikely that Russia considers hydronuclear 'experiments' (or tests) to be prohibited 'explosions'. Despite certain reported divergences, hydronuclear tests are widely regarded as prohibited under the CTBT.
+explain: Again, it depends on whom you ask. According to the US interpretation of the zero-yield standard, hydronuclear tests are prohibited, regardless of whether they are conducted in a laboratory containment vessel. However, it is unlikely that Russia considers hydronuclear "experiments" (or tests) to be prohibited "explosions." Despite certain reported divergences, hydronuclear tests are widely regarded as prohibited under the CTBT.
 show verdict: no
 
 QUESTION
@@ -247,7 +247,7 @@ explain: Computer simulations to replace nuclear materials are widely regarded a
 QUESTION
 question: Inertial confinement fusion experiments
 answer: permitted
-explain: The Clinton administration's article-by-article analysis of the treaty lists "activities not prohibited", which includes: hydrodynamic experiments that might involve sub-critical amounts of fissile materials, inertial confinement fusion (ICF) experiments, experiments using pulsed-power facilities and the operation of nuclear power or research reactors.
+explain: The Clinton administration's article-by-article analysis of the treaty lists "activities not prohibited," which includes: hydrodynamic experiments that might involve sub-critical amounts of fissile materials, inertial confinement fusion (ICF) experiments, experiments using pulsed-power facilities and the operation of nuclear power or research reactors.
 
 QUESTION
 question: A 10 kt underground nuclear test, well below the Threshold Test Ban Treaty threshold of 150 kt
@@ -305,7 +305,7 @@ text: Nicely done. A few curveballs, but that's because they really are curvebal
 
 ENDING
 from score: 0
-text: Good effort! If you're interested in going down a rabbit hole to see what's all this confusion about a treaty that is supposed to simply ban all nuclear tests, please feel free to look through the [sources and links](#sources). Happy reading!
+text: Good effort! If you're interested in going down a rabbit hole to see what's this confusion about a treaty that is supposed to simply ban all nuclear tests, please feel free to look through the [sources and links](#sources). Happy reading!
 
 # ---------- SOURCES ----------
 SOURCES
