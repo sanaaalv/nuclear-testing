@@ -28,7 +28,7 @@
 
 # ---------- TOP OF THE PAGE ----------
 PAGE
-eyebrow: Preserving the nuclear testing moratorium
+eyebrow: Preserving the nuclear testing moratorium in turbulent times
 title: What Counts as a Prohibited Nuclear Explosion?
 paragraph: Recent concerns regarding China’s alleged covert nuclear test in 2020 have revived old debates about the effectiveness of the Comprehensive Nuclear-Test-Ban Treaty’s (CTBT) verification regime in detecting low-yield nuclear tests, as well as concerns about the fragility of the norm against testing amid broader developments. Ambiguities around definitions, and what the treaty text permits and prohibits, have complicated the situation further. As the CTBT marks thirty years since it opened for signature, the treaty has still not entered into force, and therefore, its consultations and clarifications and on-site inspection mechanisms remain unavailable. In the current strained geopolitical environment, the question of what can be done to preserve the nuclear testing moratorium is therefore an urgent one, particularly in the absence of the CTBT’s entry-into-force and of additional voluntary confidence-building measures, at a time when the risk of nuclear experiments or activities that may be prohibited being conducted and going undetected, or being misinterpreted, is rising.
 
@@ -246,14 +246,14 @@ answer: permitted
 explain: The Clinton administration's article-by-article analysis of the treaty lists "activities not prohibited", which includes: hydrodynamic experiments that might involve sub-critical amounts of fissile materials, inertial confinement fusion (ICF) experiments, experiments using pulsed-power facilities and the operation of nuclear power or research reactors.
 
 QUESTION
-question: A 10 kt underground nuclear test, well below the TTBT threshold of 150 kt
+question: A 10 kt underground nuclear test, well below the Threshold Test Ban Treaty threshold of 150 kt
 answer: prohibited
-explain: The 1974 TTBT permitted underground tests up to 150 kt, but underground nuclear testing is prohibited by the CTBT.
+explain: Underground nuclear testing is prohibited by the CTBT.
 
 QUESTION
 question: Non-nuclear chemical high-explosive experiments in order to better detect low-yield nuclear explosions
 answer: permitted
-explain: It is not a nuclear explosion. In September 2026, the NNSA conducted one such chemical high-explosive experiment at the Nevada National Security Site to improve detection of decoupled explosions.
+explain: It is not a nuclear explosion. In September 2026, the US National Nuclear Security Administration (NNSA) conducted one such chemical high-explosive experiment at the Nevada National Security Site to improve detection of decoupled explosions.
 
 
 QUESTION
@@ -283,6 +283,12 @@ explain: Unlike the 150-kt limit in the Threshold Test Ban Treaty, the CTBT does
 # ---------- FINAL SCORE MESSAGES ----------
 # The page uses the first ending whose "from score" the reader reaches.
 # cookie: yes adds the little cookie animation.
+# confetti: yes add the little confetti animation
+
+ENDING
+from score: 13
+confetti: yes
+text: A perfect score, congrats!
 
 ENDING
 from score: 10
@@ -295,7 +301,7 @@ text: Nicely done. A few curveballs, but that's because they really are curvebal
 
 ENDING
 from score: 0
-text: Great effort! If you're interested in going down a rabbit hole to see what's all this confusion about a treaty that is supposed to simply ban all nuclear tests, please feel free to look through the [sources and links](#sources). Happy reading!
+text: Good effort! If you're interested in going down a rabbit hole to see what's all this confusion about a treaty that is supposed to simply ban all nuclear tests, please feel free to look through the [sources and links](#sources). Happy reading!
 
 # ---------- SOURCES ----------
 SOURCES
