@@ -14,7 +14,7 @@
    TYPE Courier Prime throughout, a readable typewriter face
    LAYOUT one quiet column, generous space, no borders or shadows, flat shapes */
 :root{color-scheme:light;
- --bg:#f4ecda;--ink:#2b241b;--mute:#78695a;--soft:#ebe0c9;--soft2:#e1d3b5;
+ --bg:#f3eee5;--ink:#2b261f;--mute:#776d61;--soft:#e9e3d7;--soft2:#ddd5c6;
  --apricot:#e68a52;--rose:#d4655c;--sage:#6f9a80;--sky:#4f7fae;--sand:#d9b45a}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
@@ -78,7 +78,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--apricot);outlin
 .intro .eyebrow{text-align:left}
 .side{position:sticky;top:0;height:100vh;align-self:start;padding:36px 16px 24px;border-right:1px solid var(--soft2);display:flex;flex-direction:column;gap:6px;background:var(--bg);z-index:5}
 
-.side button{font:700 14.5px "Courier Prime","Courier New",monospace;text-align:left;border:0;background:none;color:var(--mute);padding:11px 12px;white-space:nowrap;min-height:44px;border-radius:12px;cursor:pointer}
+.side button{font:400 16px "Courier Prime","Courier New",monospace;text-align:left;border:0;background:none;color:var(--ink);padding:11px 12px;white-space:nowrap;letter-spacing:-.01em;min-height:44px;border-radius:12px;cursor:pointer}
 .side button:hover{color:var(--ink);background:var(--soft)}
 .side button[aria-selected=true]{background:var(--ink);color:var(--bg)}
 .side .brand{font:400 13px/1.4 "Courier Prime","Courier New",monospace;white-space:normal;color:var(--mute);padding:8px 12px;margin:0 0 14px;min-height:0}
@@ -87,7 +87,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--apricot);outlin
 .side .brand .short{display:none}
 .terms details{background:var(--soft)!important}
 .terms h2{margin-bottom:14px}
-@media(max-width:899px){.shell{display:block}.side{height:auto;flex-direction:row;justify-content:center;flex-wrap:wrap;border-right:0;border-bottom:1px solid var(--soft2);padding:10px 12px;gap:4px}.side .brand{margin:0;padding:8px 8px;font:700 13.5px "Courier Prime","Courier New",monospace}.side .brand .long{display:none}.side .brand .short{display:inline}.side .brand[aria-selected=true]{background:var(--ink);color:var(--bg)}.side button{padding:8px 8px;font-size:13.5px}}
+@media(max-width:899px){.shell{display:block}.side{height:auto;flex-direction:row;justify-content:center;flex-wrap:wrap;border-right:0;border-bottom:1px solid var(--soft2);padding:10px 12px;gap:4px}.side .brand{margin:0;padding:8px 8px;font:400 14.5px "Courier Prime","Courier New",monospace}.side .brand .long{display:none}.side .brand .short{display:inline}.side .brand[aria-selected=true]{background:var(--ink);color:var(--bg)}.side button{padding:8px 8px;font-size:14.5px}}
 .src li{overflow-wrap:anywhere}
 .acc{margin-top:30px}
 .acc h3{font-size:24px;margin-bottom:6px}
@@ -322,7 +322,7 @@ function build(B){
   const k=SH[one(b,"shape","point").toLowerCase()]||"dot";
   return{id:"m"+i,v,v2:v2||undefined,k:(k==="range"||k==="open")&&!v2?"dot":k,lab:one(b,"label"),short:one(b,"short name",one(b,"label")),title:one(b,"title",one(b,"label")),txt:one(b,"text"),hot:/^y/i.test(one(b,"highlight"))}}).filter(Boolean);
  $("terms").innerHTML=get("TERM").map(b=>`<details><summary>${rich(one(b,"name"))}</summary><p>${rich(one(b,"text"))}</p></details>`).join("");
- $("qHead").innerHTML=rich(one(QI,"heading"));{const n=parseFloat(one(QI,"background strength","32"));if(!isNaN(n))$("tab-quiz").style.setProperty("--dial",Math.min(100,Math.max(0,n))/100)}{const n=parseFloat(one(P,"tower strength","40"));if(!isNaN(n))$("tab-terms").style.setProperty("--tower",Math.min(100,Math.max(0,n))/100)}$("qIntro").innerHTML=rich(one(QI,"intro"));
+ $("qHead").innerHTML=rich(one(QI,"heading"));{const n=parseFloat(one(QI,"background strength","42"));if(!isNaN(n))$("tab-quiz").style.setProperty("--dial",Math.min(100,Math.max(0,n))/100)}{const n=parseFloat(one(P,"tower strength","40"));if(!isNaN(n))$("tab-terms").style.setProperty("--tower",Math.min(100,Math.max(0,n))/100)}$("qIntro").innerHTML=rich(one(QI,"intro"));
  const WD={permitted:"allowed",prohibited:"banned",unclear:"disputed",true:"true",false:"false"};
  const Q=get("QUESTION").map(b=>{const a=one(b,"answer").toLowerCase().split(/\s+or\s+/).map(x=>WD[x.trim()]).filter(Boolean);
   if(!a.length){warns.push(`Block starting on line ${b.line}: the answer must be permitted, prohibited, unclear, true or false.`);return null}
