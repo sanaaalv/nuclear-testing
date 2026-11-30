@@ -6,7 +6,7 @@
 <title>Where Is the Line?</title>
 <!-- This file is the machinery. To change any words, edit content.txt instead. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Cutive+Mono&display=swap">
 <style>
 /* VOICE calm, plain, a little curious. Reported readings, never verdicts
    IDEA a yield scale with a draggable test pin, an honest straight-scale strip, then a sorting quiz
@@ -153,6 +153,11 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--apricot);outlin
 .src li{margin-bottom:8px}
 a{color:var(--sky)}
 .foot{background:var(--bg)}
+.intro p:not(.eyebrow),#tab-quiz .lede,.src li,.srcs .small,figcaption{font-family:"Cutive Mono","Courier Prime","Courier New",monospace;font-weight:400;color:#2f2a24}
+.intro p:not(.eyebrow){font-size:18.5px;line-height:1.7}
+#tab-quiz .lede{font-size:17.5px;line-height:1.7}
+.src li,.srcs .small{font-size:15.5px;line-height:1.65}
+figcaption{font-size:15px}
 #tab-terms{position:relative;min-height:100vh}
 #tab-terms .wrap,#tab-quiz .wrap{position:relative;z-index:1}
 .wires-bg{position:absolute;inset:0;width:100%;height:100%;color:var(--ink);opacity:var(--tower,.4);pointer-events:none;z-index:0;overflow:visible}
