@@ -106,7 +106,20 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--apricot);outlin
 .confetti i{position:absolute;left:0;top:0;height:11px;border-radius:2px;opacity:0;animation:conf 1.7s cubic-bezier(.2,.7,.3,1) var(--d) forwards}
 @keyframes conf{0%{opacity:1;transform:translate(0,0) rotate(0)}75%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r))}}
 @media(prefers-reduced-motion:reduce){.confetti{display:none}}
-.qnav{display:flex;justify-content:center;gap:12px;margin-top:20px;flex-wrap:wrap}
+.qend{display:flex;flex-direction:column;align-items:center;gap:14px;margin:20px auto 0;max-width:760px}
+.qend .final{margin:6px auto 4px}
+.qnav{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.qnav[hidden],.review[hidden]{display:none}
+.review{align-self:stretch;background:var(--soft);border-radius:20px;padding:4px 24px;margin-top:10px}
+.review summary{cursor:pointer;list-style:none;text-align:center;font:400 18px "Courier Prime","Courier New",monospace;padding:14px 0}
+.review summary::-webkit-details-marker{display:none}
+.review summary::after{content:" +";color:var(--apricot)}
+.review[open] summary::after{content:" \2212"}
+.review ol{margin:0 0 18px;padding-left:24px}
+.review li{padding:12px 0;border-top:1px solid var(--soft2)}
+.review .rq{font-weight:700;margin:0 0 4px}
+.review .ra{margin:0 0 4px;color:var(--ink)}
+.review .rx{margin:0;color:var(--mute);font-size:15px;text-align:justify;hyphens:auto}
 .qnav button{font:500 15px "Courier Prime","Courier New",monospace;border:0;border-radius:999px;background:var(--soft2);color:var(--ink);padding:10px 20px;min-height:44px;cursor:pointer}
 .qnav button:disabled{opacity:.4;cursor:default}
 .qnav button:not(:disabled):hover{background:color-mix(in srgb,var(--apricot) 28%,var(--soft2))}
@@ -147,8 +160,8 @@ a{color:var(--sky)}
 .tower{position:absolute;right:max(2vw,12px);bottom:-1px;height:min(80vh,600px);width:auto;color:var(--ink);opacity:var(--tower,.4);pointer-events:none;z-index:0}
 @media(max-width:1180px){#tab-terms{padding-bottom:340px}.tower{height:320px}}
 #tab-quiz{position:relative;overflow:hidden}
-.dial{position:absolute;top:-50px;left:-70px;width:min(700px,62vw);height:auto;opacity:var(--dial,.32);mix-blend-mode:multiply;pointer-events:none;z-index:0;transform:rotate(-8deg)}
-@media(max-width:600px){.dial{width:420px;top:-20px;left:-90px}}
+.dial{position:absolute;top:-50px;left:-70px;width:min(820px,70vw);height:auto;opacity:var(--dial,.42);mix-blend-mode:multiply;pointer-events:none;z-index:0;transform:rotate(-8deg)}
+@media(max-width:600px){.dial{width:480px;top:-20px;left:-100px}}
 
 .foot h2{font-size:26px}
 @media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}.swipe{display:block}}
@@ -250,8 +263,12 @@ a{color:var(--sky)}
       </div>
       <div class="fb" id="fb" aria-live="polite"></div>
     </div>
-    <div class="qnav"><button id="prev">&larr; Previous question</button><button id="nx">Next &rarr;</button></div>
-    <p class="final" id="final" hidden></p>
+    <div class="qend">
+      <p class="final" id="final" hidden></p>
+      <div class="qnav" id="againRow" hidden><button id="again">Play again</button></div>
+      <div class="qnav"><button id="prev">&larr; Previous question</button><button id="nx">Next &rarr;</button></div>
+      <details class="review" id="review" hidden><summary>Read all the answers</summary><ol id="reviewList"></ol></details>
+    </div>
   </div>
 </section>
 
@@ -420,11 +437,16 @@ function showQ(i){qi=i;const q=Q[i],a=answers[i];$("qn").textContent=`${i+1} of 
   $("fb").innerHTML=`<div><h3>${ok?"Right.":"Not quite."}</h3><p>${head?`<b>${head}</b> `:""}${rich(body)}</p></div><div class="score"></div>`}
  else $("fb").innerHTML="";
  $("fb").hidden=!a;
- $("prev").disabled=i===0;$("nx").disabled=!a;$("nx").innerHTML=i===last?"Play again":"Next &rarr;";
- const f=$("final");if(answered()===Q.length){f.hidden=false;if(!revealed){f.innerHTML='<button class="chip" id="reveal" style="font-size:17px;padding:12px 24px">Reveal score</button>';$("reveal").addEventListener("click",()=>{revealed=true;showQ(qi)})}else{const n=scoreNow(),e=EN.find(x=>n>=x.min);f.innerHTML=`<b>Final score: ${n} / ${Q.length}</b><br>`+(e?rich(e.txt)+(e.cookie?" "+COOKIE:"")+(e.confetti?CONFETTI():""):"")}}else f.hidden=true}
+ const done=answered()===Q.length;
+ $("prev").disabled=i===0;$("nx").disabled=!a;$("nx").innerHTML="Next &rarr;";$("nx").hidden=done&&i===last;
+ $("againRow").hidden=!done;$("review").hidden=!done;
+ const f=$("final");if(done){f.hidden=false;if(!revealed){f.innerHTML='<button class="chip" id="reveal" style="font-size:17px;padding:12px 24px">Check your score!</button>';$("reveal").addEventListener("click",()=>{revealed=true;showQ(qi)})}else{const n=scoreNow(),e=EN.find(x=>n>=x.min);f.innerHTML=`<b>Final score: ${n} / ${Q.length}</b><br>`+(e?rich(e.txt)+(e.cookie?" "+COOKIE:"")+(e.confetti?CONFETTI():""):"")}}else f.hidden=true}
 function pick(b){if(answers[qi]!==undefined)return;answers[qi]=b.dataset.v;showQ(qi)}
+const AL={allowed:"Permitted",banned:"Prohibited",disputed:"Unclear",true:"True",false:"False"};
+$("reviewList").innerHTML=Q.map(q=>`<li><p class="rq">${rich(q.q)}</p><p class="ra">Answer: ${q.a.map(x=>AL[x]).join(" or ")}</p><p class="rx">${rich(q.ex||q.cu[q.a[0]]||"")}</p></li>`).join("");
+$("again").addEventListener("click",()=>{answers.length=0;revealed=false;$("review").open=false;showQ(0);$("tab-quiz").scrollIntoView({behavior:"smooth"})});
 $("prev").addEventListener("click",()=>{if(qi>0)showQ(qi-1)});
-$("nx").addEventListener("click",()=>{if(qi===last){answers.length=0;revealed=false;showQ(0)}else showQ(qi+1)});
+$("nx").addEventListener("click",()=>{if(qi<last)showQ(qi+1)});
 showQ(0);
 }
 
