@@ -166,7 +166,7 @@ figcaption{font-size:15px}
 .tower{position:absolute;right:max(2vw,12px);bottom:-1px;height:min(80vh,600px);width:auto;color:var(--ink);opacity:var(--tower,.4);pointer-events:none;z-index:0}
 @media(max-width:1180px){#tab-terms{padding-bottom:340px}.tower{height:320px}}
 #tab-quiz{position:relative;overflow:hidden;min-height:100vh}
-.dial{position:absolute;top:50vh;left:50%;width:min(800px,72vw);height:auto;opacity:var(--dial,.42);mix-blend-mode:multiply;pointer-events:none;z-index:0;transform:translate(-50%,-50%) rotate(-8deg)}
+.dial{position:absolute;top:450px;left:50%;width:min(800px,72vw);height:auto;opacity:var(--dial,.42);mix-blend-mode:multiply;pointer-events:none;z-index:0;transform:translate(-50%,-50%) rotate(-8deg)}
 @media(max-width:600px){.dial{width:480px}}
 
 .foot h2{font-size:26px}
@@ -295,6 +295,8 @@ figcaption{font-size:15px}
 {
 const $=id=>document.getElementById(id);
 let redraw=()=>{};
+function placeDial(){const s=$("tab-quiz"),g=s.querySelector(".game"),d=s.querySelector(".dial");if(s.hidden||!g||!d)return;d.style.top=Math.round(g.getBoundingClientRect().top-s.getBoundingClientRect().top+70)+"px"}
+addEventListener("resize",placeDial);
 function wires(){const sec=$("tab-terms"),t=sec.querySelector(".tower"),g=sec.querySelector(".wires-bg");if(sec.hidden||!t||!g)return;
  const S=sec.getBoundingClientRect(),R=t.getBoundingClientRect();if(!R.width)return;
  const P=(vx,vy)=>[R.left-S.left+(vx+60)/260*R.width,R.top-S.top+vy/520*R.height],H=S.height,W=S.width;
@@ -306,7 +308,7 @@ const wro=new ResizeObserver(()=>wires());wro.observe(document.getElementById("t
 const VIEWS={"":["t0","home"],"key-terms":["tk","tab-terms"],"scale":["t1","tab-explore"],"quiz":["t2","tab-quiz"],"sources":["t3","tab-sources"]};
 function go(name,keep){if(!VIEWS[name])name="";
  for(const k in VIEWS){const[t,p]=VIEWS[k];$(t).setAttribute("aria-selected",k===name);$(p).hidden=k!==name}
- if(name==="scale")redraw();if(name==="key-terms")wires();
+ if(name==="scale")redraw();if(name==="key-terms")wires();if(name==="quiz")placeDial();
  if(!keep&&location.hash.slice(1)!==name){if(name)location.hash=name;else history.replaceState(null,"",location.pathname+location.search)}
  window.scrollTo(0,0)}
 for(const k in VIEWS)$(VIEWS[k][0]).addEventListener("click",()=>go(k));
