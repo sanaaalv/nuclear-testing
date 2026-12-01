@@ -295,7 +295,7 @@ figcaption{font-size:15px}
 {
 const $=id=>document.getElementById(id);
 let redraw=()=>{};
-function placeDial(){const s=$("tab-quiz"),g=s.querySelector(".game"),d=s.querySelector(".dial");if(s.hidden||!g||!d)return;d.style.top=Math.round(g.getBoundingClientRect().top-s.getBoundingClientRect().top+70)+"px"}
+function placeDial(){const s=$("tab-quiz"),g=s.querySelector(".game"),d=s.querySelector(".dial");if(s.hidden||!g||!d)return;d.style.top=Math.round(g.getBoundingClientRect().top-s.getBoundingClientRect().top+20)+"px"}
 addEventListener("resize",placeDial);
 function wires(){const sec=$("tab-terms"),t=sec.querySelector(".tower"),g=sec.querySelector(".wires-bg");if(sec.hidden||!t||!g)return;
  const S=sec.getBoundingClientRect(),R=t.getBoundingClientRect();if(!R.width)return;
