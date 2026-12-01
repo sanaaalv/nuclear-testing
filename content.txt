@@ -218,8 +218,8 @@ explain: Subcritical experiments are understood to be fully consistent with the 
 QUESTION
 question: Hydronuclear tests releasing a few kilograms of TNT equivalent
 answer: unclear or prohibited
-explain if unclear: Depends on whom you ask. The US definition of zero yield prohibits all nuclear explosions that produce a self-sustaining supercritical chain reaction of any kind. However, Russia reportedly considered that the release of nuclear energy from permitted experiments might range up to 100 kg of TNT equivalent, unlike the US limit of around 2 kg. Reported declarations from Russian officials indicate that testing with yields around 100 kg is not a violation of the hydronuclear regime. Despite differing interpretations, hydronuclear tests are widely regarded as prohibited under the CTBT.
-explain if prohibited: Under the US definition of zero yield, to which the CTBT is commonly referred, all nuclear explosions that produce a self-sustaining supercritical chain reaction of any kind are prohibited. While it is worth bearing in mind that Russia reportedly considers tests involving yields of around 100 kg to be permissible, hydronuclear tests are widely regarded as prohibited under the CTBT.
+explain if unclear: Depends on whom you ask. The US definition of zero yield prohibits all nuclear explosions that produce a self-sustaining supercritical chain reaction of any kind. However, Russia reportedly considered that the release of nuclear energy from permitted experiments might range up to 100 kg of TNT equivalent. Reported declarations from Russian officials indicate that testing with yields around 100 kg is not a violation of the hydronuclear regime. Despite differing interpretations, hydronuclear tests are widely regarded as prohibited under the CTBT.
+explain if prohibited: Under the US definition of zero yield, to which the CTBT is commonly referred, all nuclear explosions that produce a self-sustaining supercritical chain reaction of any kind are prohibited. While it is worth noting that Russia reportedly considers tests involving yields of around 100 kg to be permissible, hydronuclear tests are widely regarded as prohibited under the CTBT.
 explain if permitted: Under the US definition of zero yield, to which the CTBT is commonly referred, all nuclear explosions that produce a self-sustaining supercritical chain reaction of any kind are prohibited. While it is worth noting that reported declarations from Russian officials suggest that testing with yields of around 100 kg would not constitute a prohibited explosion, hydronuclear tests are widely regarded as prohibited under the CTBT.
 show verdict: no
 
@@ -230,9 +230,9 @@ explain: Again, it depends on whom you ask. According to the US interpretation o
 show verdict: no
 
 QUESTION
-question: Nuclear tests set off in an underground salt cavity to muffle/reduce the seismic signal
+question: Nuclear tests set off in a deep underground cavity to reduce the seismic signal
 answer: prohibited
-explain: A nuclear test in a salt cavity to muffle or reduce the seismic signal would be a cheating scenario to evade monitoring capabilities. Known as a "decoupled explosion," these explosions are therefore as prohibited as any other.
+explain: A nuclear test in an underground cavity to muffle or reduce the seismic signal would be a cheating scenario to evade monitoring capabilities. Known as a "decoupled explosion," these explosions are therefore as prohibited as any other.
 
 QUESTION
 question: Peaceful nuclear explosions conducted for non-military purposes such as the large-scale excavation to create reservoirs, canals and ports
@@ -250,9 +250,9 @@ answer: permitted
 explain: The Clinton administration's article-by-article analysis of the treaty lists "activities not prohibited," which includes: hydrodynamic experiments that might involve sub-critical amounts of fissile materials, inertial confinement fusion (ICF) experiments, experiments using pulsed-power facilities and the operation of nuclear power or research reactors.
 
 QUESTION
-question: A 10 kt underground nuclear test, well below the Threshold Test Ban Treaty threshold of 150 kt
+question: A 1 kt underground nuclear test, well below the Threshold Test Ban Treaty threshold of 150 kt
 answer: prohibited
-explain: Underground nuclear testing is prohibited by the CTBT.
+explain: Underground nuclear explosive testing is prohibited by the CTBT.
 
 QUESTION
 question: Non-nuclear chemical high-explosive experiments in order to better detect low-yield nuclear explosions
@@ -282,7 +282,7 @@ QUESTION
 question: True or false: 
 The CTBT establishes a yield threshold that defines a nuclear explosion that would be prohibited under the treaty. 
 answer: false
-explain: Unlike the 150-kt limit in the Threshold Test Ban Treaty, the CTBT does not establish a yield threshold that defines a nuclear explosion that would be prohibited under the treaty. 
+explain: Unlike the 150 kt limit in the Threshold Test Ban Treaty, the CTBT does not establish a yield threshold that defines a nuclear explosion that would be prohibited under the treaty. 
 
 # ---------- FINAL SCORE MESSAGES ----------
 # The page uses the first ending whose "from score" the reader reaches.
@@ -297,7 +297,7 @@ text: A perfect score, congrats!
 ENDING
 from score: 10
 cookie: yes
-text: Hurray! Clearly, you know your way around the fine print. Have a cookie!
+text: Hurray! Clearly, you know your way around the fine print. Have a cookie.
 
 ENDING
 from score: 6
@@ -305,7 +305,7 @@ text: Nicely done. A few curveballs, but that's because they really are curvebal
 
 ENDING
 from score: 0
-text: Good effort! If you're interested in going down a rabbit hole to see what's this confusion about a treaty that is supposed to simply ban all nuclear tests, please feel free to look through the [sources and links](#sources). Happy reading!
+text: Good try. If you're interested in going down a rabbit hole to understand what is this confusion about a treaty that is supposed to simply ban all nuclear tests, please feel free to look through the [sources and links](#sources). Happy reading!
 
 # ---------- SOURCES ----------
 SOURCES
