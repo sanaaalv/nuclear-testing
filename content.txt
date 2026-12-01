@@ -250,7 +250,7 @@ answer: permitted
 explain: The Clinton administration's article-by-article analysis of the treaty lists "activities not prohibited," which includes: hydrodynamic experiments that might involve sub-critical amounts of fissile materials, inertial confinement fusion (ICF) experiments, experiments using pulsed-power facilities and the operation of nuclear power or research reactors.
 
 QUESTION
-question: A 1 kt underground nuclear test, well below the Threshold Test Ban Treaty threshold of 150 kt
+question: A 1 kt underground nuclear test, well below the 150 kt threshold of the Threshold Test Ban Treaty
 answer: prohibited
 explain: Underground nuclear explosive testing is prohibited by the CTBT.
 
