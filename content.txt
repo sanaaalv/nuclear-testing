@@ -37,7 +37,7 @@ photo: castle-bravo.jpg
 photo description: The fireball and layered cloud of the Castle Bravo nuclear test, glowing orange against a dark red sky
 caption: Plate 1. Castle Bravo, 1 March 1954, about 15 megatonnes, nearly three times what its planners estimated. Toned to sepia.
 tab key terms: Key terms
-# tower strength: how visible the Trinity tower drawing on the Key terms page is, from 0 to 100
+# tower strength: no longer used (the tower is now a solid drawing). Safe to leave or delete.
 tower strength: 40
 tab 1: Explore the scale
 tab 2: Test yourself
@@ -172,7 +172,7 @@ yield: 50 Mt
 shape: point
 text: Detonated by the Soviet Union on 30 October 1961, the largest nuclear device ever set off. It yielded approximately 50 megatons, more than 3,000 times Hiroshima.
 
-# ---------- KEY TERMS (the fold-out list under the scale) ----------
+# ---------- KEY TERMS (shown in the open folder on the Key terms page) ----------
 
 TERM
 name: Zero yield
@@ -205,7 +205,7 @@ text: "What the seismometers see" is the real yield divided by the decoupling fa
 # True/false questions: just use answer: true or answer: false.
 
 QUIZ INTRO
-# background strength: how visible the dial picture behind the quiz is, from 0 (invisible) to 100 (full)
+# background strength: no longer used (the dial now sits on the desk at the bottom of the scale page). Safe to leave or delete.
 background strength: 30
 heading: How is each event under the CTBT widely understood?
 intro: Pick how each event is widely understood under the treaty: permitted, prohibited or unclear, and guess whether some statements are true or false. This should give you an idea of the many ambiguities, technicalities and/or differing interpretations around what is and is not permitted under the treaty. Don't worry if you are unsure – that really is the point!
