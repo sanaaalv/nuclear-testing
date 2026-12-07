@@ -35,7 +35,7 @@ paragraph: Recent concerns regarding China’s alleged covert nuclear test in 20
 paragraph: Article I of the CTBT states that each State Party "undertakes not to carry out any nuclear weapon test explosion or any other nuclear explosion, and to prohibit and prevent any such nuclear explosion at any place under its jurisdiction or control." At what point does permitted experiment become a prohibited nuclear explosion? Explore these considerations below.
 photo: castle-bravo.jpg
 photo description: The fireball and layered cloud of the Castle Bravo nuclear test, glowing orange against a dark red sky
-caption: Plate 1. Castle Bravo, 1 March 1954, about 15 megatonnes, nearly three times what its planners estimated. Toned to sepia.
+caption: Plate 1. Castle Bravo, 1 March 1954, about 15 megatonnes, nearly three times what its planners estimated.
 tab key terms: Key terms
 # tower strength: no longer used (the tower is now a solid drawing). Safe to leave or delete.
 tower strength: 40
