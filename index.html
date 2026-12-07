@@ -348,6 +348,10 @@ a{color:#1d5fa0}
 .folder,.folder *{font-family:"Courier Prime","Courier New",monospace!important}
 .folder .fl-pocket span{font-family:"Arimo",Arial,"Liberation Sans",sans-serif!important}
 
+/* desert at the bottom of the landing page */
+#home{padding-bottom:250px}
+.home-scene{position:absolute;left:0;bottom:0;width:100%;height:220px;z-index:0;pointer-events:none}
+@media(max-width:700px){#home{padding-bottom:170px}.home-scene{height:150px}}
 </style>
 </head>
 <body>
@@ -363,6 +367,7 @@ a{color:#1d5fa0}
 </nav>
 <main>
 <header class="band" id="home">
+  <svg class="scene home-scene" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 L70 88 L120 104 L190 54 L240 80 L300 66 L360 98 L430 70 L520 102 L600 76 L660 92 L740 48 L800 84 L880 72 L950 100 L1020 62 L1090 90 L1150 70 L1200 84 L1200 140 L0 140 Z" fill="#b98a74" stroke="#1d1b19" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round"/><rect x="0" y="134" width="1200" height="86" fill="#e2bf7e"/><line x1="0" y1="134" x2="1200" y2="134" stroke="#1d1b19" stroke-width="2.5" vector-effect="non-scaling-stroke"/><g stroke="#1d1b19" stroke-width="1.6" vector-effect="non-scaling-stroke" fill="none"><path d="M60 170 h18"/><path d="M210 192 h12"/><path d="M330 160 h22"/><path d="M470 200 h14"/><path d="M590 168 h10"/><path d="M700 190 h20"/><path d="M820 158 h14"/><path d="M930 198 h18"/><path d="M1040 172 h12"/><path d="M150 150 l10 4 l6 -3 l12 6"/><path d="M640 205 l14 -4 l8 5"/></g></svg>
   <svg class="clouds" viewBox="0 0 400 160" aria-hidden="true"><path d="M30 70 C30 46 70 40 84 54 C96 30 150 30 160 56 C182 46 214 58 206 80 C222 86 214 108 190 106 L44 106 C20 106 16 80 30 70 Z" fill="#fbf2c6" stroke="#1d1b19" stroke-width="2.5"/><circle cx="330" cy="58" r="34" fill="#f5d33f" stroke="#1d1b19" stroke-width="2.5"/></svg>
   <div class="wrap">
     <div class="narrow intro">
