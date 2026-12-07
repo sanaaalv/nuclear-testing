@@ -33,9 +33,6 @@ title: What Counts as a Prohibited Nuclear Explosion?
 paragraph: Recent concerns regarding China’s alleged covert nuclear test in 2020 have revived old debates about the effectiveness of the Comprehensive Nuclear-Test-Ban Treaty’s (CTBT) verification regime in detecting low-yield nuclear tests, as well as concerns about the fragility of the norm against testing amid broader developments. Ambiguities around definitions, and what the treaty text permits and prohibits, have complicated the situation further. As the CTBT marks thirty years since it opened for signature, the treaty has still not entered into force, and therefore, its consultations and clarifications and on-site inspection mechanisms remain unavailable. In the current strained geopolitical environment, the question of what can be done to preserve the nuclear testing moratorium is therefore an urgent one, particularly in the absence of the CTBT’s entry-into-force and of additional voluntary confidence-building measures, at a time when the risk of nuclear experiments or activities that may be prohibited being conducted and going undetected, or being misinterpreted, is rising.
 
 paragraph: Article I of the CTBT states that each State Party "undertakes not to carry out any nuclear weapon test explosion or any other nuclear explosion, and to prohibit and prevent any such nuclear explosion at any place under its jurisdiction or control." At what point does permitted experiment become a prohibited nuclear explosion? Explore these considerations below.
-photo: castle-bravo.jpg
-photo description: The fireball and layered cloud of the Castle Bravo nuclear test, glowing orange against a dark red sky
-caption: Plate 1. Castle Bravo, 1 March 1954, about 15 megatonnes, nearly three times what its planners estimated.
 tab key terms: Key terms
 # tower strength: no longer used (the tower is now a solid drawing). Safe to leave or delete.
 tower strength: 40
